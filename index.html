@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Community</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Community">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#E8601C">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="manifest" href="manifest.json">
+<style>
+  html,body{margin:0;height:100%;background:#FFFAF4;overflow:hidden}
+  iframe{position:fixed;inset:0;width:100%;height:100%;border:0;padding-top:env(safe-area-inset-top);box-sizing:border-box;background:#FFFAF4}
+  #splash{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#FFFAF4;font-family:-apple-system,"SF Arabic",Tahoma,sans-serif;color:#7a5a45;transition:opacity .4s}
+  #splash img{width:110px;height:110px;border-radius:24px}
+  #splash.hide{opacity:0;pointer-events:none}
+</style>
+</head>
+<body>
+<iframe id="app" title="Community" src="https://script.google.com/macros/s/AKfycbwOm5OCFAjZ9T8ActNY_5PQ-JG1qj9j1BmvtxE2UsyTSOcCpVhyIfFMJQ70D42Js2Cd/exec"></iframe>
+<div id="splash"><img src="icon-512.png" alt="عسل أبو نايف"><div>جاري التحميل…</div></div>
+<script>
+  var s=document.getElementById('splash');
+  document.getElementById('app').addEventListener('load',function(){s.classList.add('hide')});
+  setTimeout(function(){s.classList.add('hide')},8000);
+</script>
+</body>
+</html>
